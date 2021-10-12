@@ -1,12 +1,10 @@
 # VESM1 Insect Robot Verkefni
 
-**Verkefnadagbók**
+## Verkefnadagbók Eftir Aron
 
 05.10.21
 
-Það sem við gerðum var að búa til lapirnar, við gerðum 2 hvor og festum þær síðan við krossviðarplötu. Við borðum holur viðarplötuna og festum mótorinn á hana og prófuðum mótorinn og rafrásinna með ljósonum.
-
-Við skiptum öllum verkefnunum jafnt á milli okkar.
+Við beygðum stangir til að búa til lapirnar fyrir róbotann, við gerðum 2 hvor. Aron borði holur fyrir mótorinn og lappirnar, festi mótorinn og járnstangir fyrir lapirnar. Gabriel límdi lappirnar við plast hólk og seti þær á róbotinn. Hann prófaði líka mótorinn og rafrásinna með ljósonum.
 
 ![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/IMG_0733.JPG)
 
@@ -16,4 +14,12 @@ Við skiptum öllum verkefnunum jafnt á milli okkar.
 
 07.10.21
 
-Það sem við gerðum í dag var að laga festingarnar á löpponum við mótotinn til að láta hann ganga.
+Aron byrjaði að beygja stangir fyrir festingar sem fara frá löpponum við mótorinn. Gabriel festi stangirnar við mótorinn. Síðan vorum við aðalega að laga festingarnar og fleira til að láta róbotinn ganga.
+
+(Myndir hér)
+
+12.10.21
+
+Gabriel byrjaði að setja nýjan mótor fyrir hala og tengja hann við arduino tölvuna. Aron lóðaði rafrás fyrir perurnar. Síðan setum við allt saman og próuðum hann. Við þurftum aðeins að laga festingarnar við frá löpponum við mótorinn. Síðan gerði Gabriel skó fyrir lappirnar.
+ 
+(Myndir og myndband hér)

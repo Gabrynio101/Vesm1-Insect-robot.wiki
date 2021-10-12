@@ -1,8 +1,7 @@
 # VESM1 Insect Robot Verkefni
 
-**Verkefnadagbók
+**Verkefnadagbók**
 ***
-**
 
 05.10.21
 

@@ -24,3 +24,38 @@ Aron byrjaði að beygja stangir fyrir festingar sem fara frá löpponum við m�
 Gabriel byrjaði að setja nýjan mótor fyrir hala og tengja hann við arduino tölvuna. Aron lóðaði rafrás fyrir perurnar. Síðan setum við allt saman og próuðum hann. Við þurftum aðeins að laga festingarnar við frá löpponum við mótorinn. Síðan gerði Gabriel skó fyrir lappirnar og Aron kláraði verkefnadagbókinna.
  
 (Myndir og myndband hér)
+
+
+Myndband:
+
+https://youtu.be/LdPXA0RhKg0
+
+Kóðinn: 
+
+#include <Servo.h>  // Servo library
+
+Servo myservo;      // Servo fyrir fætur
+Servo myservo2;     // Servo nr. 2 fyrir t.d. haus, fálma, hala 
+#define GREEN 12    // pinnaport 12 fyrir grænt LED
+#define RED 13      // pinnaport 12 fyrir rautt LED
+
+void setup() {
+  myservo.attach(5);        // port fyrir Servo mótor nr. 1
+  myservo2.attach(6);       // port fyrir servo mótor nr. 2
+  pinMode(GREEN, OUTPUT);
+  pinMode(RED, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(GREEN,HIGH);
+  digitalWrite(RED,LOW);
+  myservo.write(0);          // Turn clockwise at high speed
+  myservo2.write(30);
+  delay(1000);
+
+  digitalWrite(GREEN,LOW);
+  digitalWrite(RED,HIGH);
+  myservo.write(180);
+  myservo2.write(140);
+  delay(1000);
+}

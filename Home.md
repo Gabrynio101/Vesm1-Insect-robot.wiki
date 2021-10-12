@@ -1,6 +1,6 @@
 # VESM1 Insect Robot Verkefni
 
-## Verkefnadagbók Eftir Aron
+## Verkefnadagbók
 
 05.10.21
 

@@ -27,8 +27,27 @@ Aron byrjaði að beygja stangir fyrir festingar sem fara frá löpponum við m�
 
 Gabriel byrjaði að setja nýjan mótor fyrir hala og tengja hann við arduino tölvuna. Aron lóðaði rafrás fyrir perurnar. Síðan setum við allt saman og próuðum hann. Við þurftum aðeins að laga festingarnar við frá löpponum við mótorinn. Síðan gerði Gabriel skó fyrir lappirnar og Aron kláraði verkefnadagbókinna.
  
-(Myndir og myndband hér)
+Mynidir úr dag 12.10.21 :
 
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C1.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C2.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C3.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C4.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C5.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C6.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C7.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C8.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C9.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur3%2C10.JPG)
 
 Myndband:
 

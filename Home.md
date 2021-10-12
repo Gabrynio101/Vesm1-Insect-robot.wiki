@@ -20,6 +20,6 @@ Aron byrjaði að beygja stangir fyrir festingar sem fara frá löpponum við m�
 
 12.10.21
 
-Gabriel byrjaði að setja nýjan mótor fyrir hala og tengja hann við arduino tölvuna. Aron lóðaði rafrás fyrir perurnar. Síðan setum við allt saman og próuðum hann. Við þurftum aðeins að laga festingarnar við frá löpponum við mótorinn. Síðan gerði Gabriel skó fyrir lappirnar.
+Gabriel byrjaði að setja nýjan mótor fyrir hala og tengja hann við arduino tölvuna. Aron lóðaði rafrás fyrir perurnar. Síðan setum við allt saman og próuðum hann. Við þurftum aðeins að laga festingarnar við frá löpponum við mótorinn. Síðan gerði Gabriel skó fyrir lappirnar og Aron kláraði verkefnadagbókinna.
  
 (Myndir og myndband hér)

@@ -17,7 +17,11 @@ Við beygðum stangir til að búa til lapirnar fyrir róbotann, við gerðum 2 
 
 Aron byrjaði að beygja stangir fyrir festingar sem fara frá löpponum við mótorinn. Gabriel festi stangirnar við mótorinn. Síðan vorum við aðalega að laga festingarnar og fleira til að láta róbotinn ganga.
 
-(Myndir hér)
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur%202%2C1.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur%202%2C2.JPG)
+
+![](https://github.com/Gabrynio101/Vesm1-Insect-robot/blob/main/Dagur%202%2C3.JPG)
 
 12.10.21
 
